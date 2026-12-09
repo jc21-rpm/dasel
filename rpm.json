@@ -3,6 +3,6 @@
   "publish": {
     "PACKAGE": "dasel",
     "GH_USER": "jc21-rpm",
-    "VERSION": "3.11.2"
+    "VERSION": "3.12.0"
   }
 }
